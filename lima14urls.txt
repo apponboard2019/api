@@ -5,14 +5,12 @@
     "https://birchgardenad4610.top/lima/all"
   ],
   "checkNetUrls": [
-    "http://ip.splashadserver.info:8080/location",
-    "http://pro.ip-api.com/json/?key=uRZv1sU8mQYmo8J",
-    "https://pro.ip-api.com/json/?key=uRZv1sU8mQYmo8J"
+    "https://birchgardenad4610.top/location",
+    "https://copperhill3d8d8b.xyz/location"
   ],
   "verifyUrls": [
-    "http://68.178.175.161:8080/location",
-    "https://pro.ip-api.com/json/?key=azfoqwJq3CPu9pU",
-    "http://pro.ip-api.com/json/?key=azfoqwJq3CPu9pU"
+    "https://birchgardenad4610.top/location",
+    "https://copperhill3d8d8b.xyz/location"
   ],
   "validityPeriod": 120000
 }
