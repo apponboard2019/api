@@ -2,8 +2,8 @@
   "lima_signed": 1,
   "kind": "urls:com.ftools.bravevpn",
   "kid": 1,
-  "seq": 1796895275,
-  "exp": 1828431275,
-  "payload": "ewogICJiYWNrZW5kVXJscyI6IFsKICAgICJodHRwczovL2FwaS51c2FhcHAtMjQzNS5jb20vbGltYS9hbGwiLAogICAgImh0dHBzOi8vYmlyY2hnYXJkZW5hZDQ2MTAudG9wL2xpbWEvYWxsIgogIF0sCiAgImNoZWNrTmV0VXJscyI6IFsKICAgICJodHRwczovL2JpcmNoZ2FyZGVuYWQ0NjEwLnRvcC9sb2NhdGlvbiIsCiAgICAiaHR0cHM6Ly9jb3BwZXJoaWxsM2Q4ZDhiLnh5ei9sb2NhdGlvbiIKICBdLAogICJ2ZXJpZnlVcmxzIjogWwogICAgImh0dHBzOi8vYmlyY2hnYXJkZW5hZDQ2MTAudG9wL2xvY2F0aW9uIiwKICAgICJodHRwczovL2NvcHBlcmhpbGwzZDhkOGIueHl6L2xvY2F0aW9uIgogIF0sCiAgInZhbGlkaXR5UGVyaW9kIjogMTIwMDAwCn0K",
-  "sig": "MEUCIQDIwqaBhSEFwrAqhogPDtq0vANiaMZXyW3xWIY0ybm4QgIgDtCvNFHmC1yP8dnq8I3HluK/HSN+3cdAsGAiMB1tYvA="
+  "seq": 1796896416,
+  "exp": 1828432416,
+  "payload": "ewogICJiYWNrZW5kVXJscyI6IFsKICAgICJodHRwczovL2FwaS51c2FhcHAtMjQzNS5jb20vbGltYS9hbGwiCiAgXSwKICAiY2hlY2tOZXRVcmxzIjogWwogICAgImh0dHBzOi8vYmlyY2hnYXJkZW5hZDQ2MTAudG9wL2xvY2F0aW9uIiwKICAgICJodHRwczovL2NvcHBlcmhpbGwzZDhkOGIueHl6L2xvY2F0aW9uIgogIF0sCiAgInZlcmlmeVVybHMiOiBbCiAgICAiaHR0cHM6Ly9iaXJjaGdhcmRlbmFkNDYxMC50b3AvbG9jYXRpb24iLAogICAgImh0dHBzOi8vY29wcGVyaGlsbDNkOGQ4Yi54eXovbG9jYXRpb24iCiAgXSwKICAidmFsaWRpdHlQZXJpb2QiOiAxMjAwMDAKfQo=",
+  "sig": "MEQCIA+5PZbIOzX517/44i92Ma32bH/VCWhIyCxXoHTJz9OEAiBGPeh8gpRPcLtR+SbqG/VAu6J185F0//8aE+GnVsu2MQ=="
 }
