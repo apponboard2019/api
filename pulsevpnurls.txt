@@ -1,0 +1,15 @@
+{
+  "backendUrls": [
+    "https://birchgardenad4610.top/pulsevpn/all",
+    "https://copperhill3d8d8b.xyz/pulsevpn/all"
+  ],
+  "checkNetUrls": [
+    "https://birchgardenad4610.top/location",
+    "https://copperhill3d8d8b.xyz/location"
+  ],
+  "verifyUrls": [
+    "https://birchgardenad4610.top/location",
+    "https://copperhill3d8d8b.xyz/location"
+  ],
+  "validityPeriod": 120000
+}
