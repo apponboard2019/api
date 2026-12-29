@@ -1,7 +1,7 @@
 {
   "backendUrls": [
-    "https://birchgardenad4610.top/pulsevpn/all",
-    "https://copperhill3d8d8b.xyz/pulsevpn/all"
+    "https://birchgardenad4610.top/galaxy/all",
+    "https://copperhill3d8d8b.xyz/galaxy/all"
   ],
   "checkNetUrls": [
     "https://birchgardenad4610.top/location",
