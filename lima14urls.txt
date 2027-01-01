@@ -1,5 +1,6 @@
 {
   "backendUrls": [
+    "https://limapath.info/lima/all",
     "https://api.usaapp-2435.com/lima/all"
   ],
   "checkNetUrls": [
